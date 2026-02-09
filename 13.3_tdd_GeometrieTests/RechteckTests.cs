@@ -53,7 +53,8 @@ namespace _13._3_tdd_GeometrieTests // Namenskonvention: <zuTestendesProjekt>Tes
         }
 
         #endregion
-
+		
+		//Gemacht
         [TestMethod]
         [ExpectedException(typeof(ArgumentOutOfRangeException))]
         public void Breite_ZuNiedrigerWertWirftException()
@@ -64,7 +65,8 @@ namespace _13._3_tdd_GeometrieTests // Namenskonvention: <zuTestendesProjekt>Tes
             // Act
             r.Breite = -1;
         }
-
+		
+		//gemacht
         [TestMethod]
         [ExpectedException(typeof(ArgumentOutOfRangeException))]
         public void Hoehe_ZuNiedrigerWertWirftException()
@@ -75,7 +77,8 @@ namespace _13._3_tdd_GeometrieTests // Namenskonvention: <zuTestendesProjekt>Tes
             // Act
             r.Hoehe = -1;
         }
-
+		
+		//gemacht
         [TestMethod] 
         public void Umfang_WirdBerechnet()
         {
@@ -90,7 +93,8 @@ namespace _13._3_tdd_GeometrieTests // Namenskonvention: <zuTestendesProjekt>Tes
             // Assert
             Assert.AreEqual(60, ergebnis);
         }
-
+		
+		//gemacht
         [TestMethod]
         public void Flaeche_WirdBerechnet()
         {
@@ -105,7 +109,8 @@ namespace _13._3_tdd_GeometrieTests // Namenskonvention: <zuTestendesProjekt>Tes
             // Assert
             Assert.AreEqual(200, ergebnis);
         }
-
+		
+		//gemacht
         [TestMethod]
         public void Rechteck_KannMitStartwertenErsteltWerden()
         {
