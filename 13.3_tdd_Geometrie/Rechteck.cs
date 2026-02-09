@@ -12,15 +12,44 @@ namespace _13._3_tdd_Geometrie
     {
         private int breite;
         private int hoehe;
+		
+		public Rechteck(){
+			
+		}
+		
+		public Rechteck(int breite, int hoehe){
+			this.breite = breite;
+			this.hoehe = hoehe;
+		}
 
         public int Breite { 
             get { return breite; } 
-            set { breite = value; }
+            set 
+			{ 
+				if(breite < 0){
+					throw new ArgumentOutOfRangeException();
+				}
+				else{
+				
+					breite = value; 
+				}
+			
+			}
             
         }
         public int Hoehe { 
             get { return hoehe; } 
-            set { hoehe = value; }
+            set 
+			{ 
+				if(hoehe < 0){
+					throw new ArgumentOutOfRangeException();
+				}
+				else{
+				
+					hoehe = value; 
+				}
+			
+			}
         }
 
         public void Skalieren(double faktor)
@@ -32,5 +61,13 @@ namespace _13._3_tdd_Geometrie
             breite = Convert.ToInt32(breite * faktor);
             hoehe = Convert.ToInt32(hoehe * faktor);
         }
+		
+		public void Umfang(){
+			return hoehe * 2 + breite * 2;
+		}
+		
+		public void Flaeche(){
+			return hoehe * breite;
+		}
     }
 }
